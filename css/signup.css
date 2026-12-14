@@ -1,0 +1,198 @@
+/* Offset for 80px fixed header */
+.signup-main {
+  padding-top: 30px;
+  background-color: #f8fafc;
+  font-family: inherit;
+}
+
+/* Outer Section Spacing */
+.signup-wrapper {
+  padding: 40px 24px 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Split Card - Exact Original Dimensions & Pure White */
+.signup-container {
+  width: 100%;
+  max-width: 900px;
+  min-height: 580px;
+  background-color: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgb(15 23 42 / 15%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+/* Left Side Form Panel */
+.signup-form-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 32px;
+  background-color: #ffffff;
+}
+
+.signup-form-box {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+}
+
+/* Heading & Subtitle */
+.signup-heading {
+  font-family: inherit;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--color-primary);
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.signup-subtext {
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 0 26px;
+}
+
+/* Form Layout & Gaps */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.signup-field input {
+  font-family: inherit;
+  width: 100%;
+  height: 38px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #000000;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-field input::placeholder {
+  color: #6b7280;
+  font-size: 13.5px;
+}
+
+.signup-field input:focus {
+  border-color: #111827;
+  outline: 2.5px solid var(--color-primary);
+  /* outline-offset: 1px; */
+  box-shadow: none;
+}
+
+/* Royal Blue Sign Up Button */
+.signup-submit-btn {
+  font-family: inherit;
+  width: 100%;
+  height: 36px;
+  margin-top: 4px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.signup-submit-btn:hover {
+  background-color: #172554;
+}
+
+/* Login Link Below Button */
+.signup-footer-note {
+  font-family: inherit;
+  margin: 18px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+  text-align: center;
+}
+
+.signup-footer-note a {
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signup-footer-note a:hover {
+  text-decoration: underline;
+}
+
+/* Right Side Image Box with Overlay Text */
+.signup-image-side {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #0ea5e9;
+  overflow: hidden;
+}
+
+.signup-image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.signup-image-caption {
+  position: absolute;
+  left: 28px;
+  bottom: 24px;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.signup-image-caption h2 {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 2px;
+  color: #ffffff;
+}
+
+.signup-image-caption p {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0;
+  color: rgb(255 255 255 / 90%);
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .signup-wrapper {
+    padding: 28px 16px 44px;
+  }
+
+  .signup-container {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .signup-form-side {
+    padding: 36px 24px;
+  }
+
+  .signup-form-box {
+    max-width: 100%;
+  }
+
+  .signup-image-side {
+    height: 300px;
+  }
+}

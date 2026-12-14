@@ -1,0 +1,184 @@
+/* Offset for 80px fixed header */
+.login-main {
+  padding-top: 30px;
+  background-color: var(--color-page-surface);
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer Section Spacing */
+.login-wrapper {
+  width: 100%;
+  padding: 52px 24px 68px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Split Card (Exact Proportions from Screenshot) */
+.login-container {
+  width: 100%;
+  max-width: 900px;
+  min-height: 490px;
+  background-color: var(--color-white);
+  border-radius: 24px;
+  box-shadow: 0 14px 36px rgb(15 23 42 / 20%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+/* Left Side Image */
+.login-image-side {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.login-image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right Side Form Panel */
+.login-form-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 52px;
+  background-color: var(--color-white);
+}
+
+.login-form-box {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading & Subtitle */
+.login-heading {
+  font-size: 30px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.login-subtext {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-muted-text);
+  line-height: 1.5;
+  margin: 0 0 24px;
+}
+
+/* Form Layout & Gaps */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.login-field input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  font-size: 12.5px;
+  color: #111827;
+  background-color: var(--color-white);
+  border: 1.5px solid #374151;
+  border-radius: 7px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-field input::placeholder {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.login-field input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgb(59 130 246 / 28%);
+}
+
+/* Primary Royal Blue Login Button */
+.login-submit-btn {
+  width: 100%;
+  height: 42px;
+  margin-top: 6px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-submit-btn:hover {
+  background-color: #172554;
+}
+
+/* Register Link Below Button */
+.login-footer-note {
+  margin: 14px 0 0;
+  font-size: 11.5px;
+  color: var(--color-muted-text);
+  text-align: center;
+}
+
+.login-footer-note a {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-footer-note a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .login-wrapper {
+    padding: 28px 16px 44px;
+  }
+
+  .login-container {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .login-image-side {
+    height: 250px;
+  }
+
+  .login-form-side {
+    padding: 36px 24px;
+  }
+
+  .login-form-box {
+    max-width: 100%;
+  }
+}

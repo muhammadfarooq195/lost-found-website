@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Report Lost | CityWide Lost &amp; Found</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/report-lost.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Lost and Found home">
+        <img src="images/logo/website-logo.png" alt="Lost and Found logo" />
+        <span>Lost &amp; Found</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="report-lost.html">Report Lost</a>
+        <a href="report-found.html">Report Found</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-button" href="login.html">Login</a>
+        <a class="nav-button nav-button-signup" href="signup.html"> Sign Up </a>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+    </header>
+
+    <main>
+      <section class="lost-hero">
+        <div class="lost-hero-content">
+          <h1>Post Your Lost Item Report</h1>
+          <p>
+            Submit a detailed and accurate report to maximize your chances of
+            recovery. Our intelligent matching system connects your lost item
+            with potential found reports quickly and securely.
+          </p>
+
+          <div class="lost-guidance-grid">
+            <article class="lost-guidance-card">
+              <h2>How to Post</h2>
+              <ul>
+                <li>Provide clear item name and category.</li>
+                <li>Mention last known location and time.</li>
+                <li>Add unique identifying features.</li>
+                <li>Upload clear supporting images (if available).</li>
+                <li>Provide accurate contact details for updates.</li>
+              </ul>
+            </article>
+
+            <article class="lost-guidance-card">
+              <h2>What to Include</h2>
+              <ul>
+                <li>Exact item description (color, brand, size).</li>
+                <li>Distinctive marks or damage details.</li>
+                <li>Location specifics (building, area, landmark).</li>
+                <li>Approximate date &amp; time of loss.</li>
+                <li>Any proof of ownership information.</li>
+              </ul>
+            </article>
+          </div>
+
+          <a class="start-posting-button" href="#lost-reports"
+            >Start Posting Now</a
+          >
+        </div>
+      </section>
+
+      <section class="lost-reports-section" id="lost-reports">
+        <div class="lost-reports-container">
+          <div class="lost-reports-header">
+            <div class="lost-reports-intro">
+              <div class="community-label">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"
+                  ></path>
+                  <path d="m7.5 4.27 9 5.15"></path>
+                  <polyline points="3.29 7 12 12 20.71 7"></polyline>
+                  <line x1="12" x2="12" y1="22" y2="12"></line>
+                  <circle cx="18.5" cy="15.5" r="2.5"></circle>
+                  <path d="M20.27 17.27 22 19"></path>
+                </svg>
+                <span>Community Lost Reports</span>
+              </div>
+              <h2>Lost Items</h2>
+              <p>
+                Browse reported lost belongings and help return valuable items
+                back to their rightful owners safely and professionally.
+              </p>
+              <label class="lost-search">
+                <span class="visually-hidden">Search lost items</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m21 21-4.34-4.34"></path>
+                  <circle cx="11" cy="11" r="8"></circle>
+                </svg>
+                <input
+                  type="search"
+                  placeholder="Search lost items..."
+                  aria-label="Search lost items"
+                />
+              </label>
+            </div>
+
+            <div class="lost-report-count-card">
+              <div class="lost-report-count-content">
+                <p>Total Lost Reports</p>
+                <h3>0</h3>
+                <button type="button" class="open-report-modal">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 5v14M5 12h14"></path>
+                  </svg>
+                  <span>Report Lost Item</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lost-empty-state">
+            <div class="lost-empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"
+                ></path>
+                <path d="m7.5 4.27 9 5.15"></path>
+                <polyline points="3.29 7 12 12 20.71 7"></polyline>
+                <line x1="12" x2="12" y1="22" y2="12"></line>
+                <circle cx="18.5" cy="15.5" r="2.5"></circle>
+                <path d="M20.27 17.27 22 19"></path>
+              </svg>
+            </div>
+            <h3>No Lost Items Found</h3>
+            <p>No lost reports are available right now.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lost-report-dialog" aria-labelledby="lost-report-title">
+      <div class="lost-report-modal">
+        <button
+          type="button"
+          class="close-report-modal"
+          aria-label="Close report form"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m18 6-12 12M6 6l12 12"></path>
+          </svg>
+        </button>
+
+        <div class="lost-modal-heading">
+          <h2 id="lost-report-title">Report Lost Item</h2>
+          <p>Share details about your lost belonging.</p>
+        </div>
+
+        <form class="lost-report-form">
+          <div class="lost-form-group">
+            <label for="lost-item-name">Item Name</label>
+            <input
+              type="text"
+              id="lost-item-name"
+              name="name"
+              placeholder="e.g. Black Wallet"
+              required
+            />
+          </div>
+
+          <div class="lost-form-group">
+            <label for="lost-item-description">Description</label>
+            <textarea
+              id="lost-item-description"
+              name="description"
+              rows="4"
+              placeholder="Describe item but hide one distinct feature..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="lost-form-group">
+            <label for="lost-item-location">Lost Location</label>
+            <input
+              type="text"
+              id="lost-item-location"
+              name="location"
+              placeholder="Enter location"
+              required
+            />
+          </div>
+
+          <div class="lost-form-group lost-upload-group">
+            <p class="lost-upload-label">Upload Image</p>
+            <label class="lost-upload-area" for="lost-item-image">
+              <span class="lost-upload-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 16V4m0 0L7 9m5-5 5 5"></path>
+                  <path
+                    d="M20 16.5v3a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5v-3"
+                  ></path>
+                </svg>
+              </span>
+              <span class="lost-upload-title">Upload Lost Item Image</span>
+              <span class="lost-upload-types">PNG, JPG or JPEG</span>
+              <input
+                type="file"
+                id="lost-item-image"
+                name="image"
+                accept="image/*"
+                required
+              />
+            </label>
+          </div>
+
+          <button type="submit" class="submit-lost-report">
+            Submit Lost Report
+          </button>
+        </form>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-column footer-about">
+          <h2>CityWide Lost &amp; Found</h2>
+          <p>
+            Helping communities reconnect with their lost belongings through
+            smart matching, real-time alerts, and secure reporting.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li>
+              <a href="index.html" style="color: inherit; text-decoration: none"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="report-lost.html"
+                style="color: inherit; text-decoration: none"
+                >Report Lost Item</a
+              >
+            </li>
+            <li>
+              <a
+                href="report-found.html"
+                style="color: inherit; text-decoration: none"
+                >Submit Found Item</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#faq"
+                style="color: inherit; text-decoration: none"
+                >FAQ</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Support</h3>
+          <ul>
+            <li>
+              <a href="#" style="color: inherit; text-decoration: none"
+                >Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a href="#" style="color: inherit; text-decoration: none"
+                >Terms &amp; Conditions</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                style="color: inherit; text-decoration: none"
+                >Help Center</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                style="color: inherit; text-decoration: none"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-column footer-contact">
+          <h3>Contact</h3>
+          <address>
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Bahawalpur, Pakistan</span>
+            </p>
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>support@citylostfound.com</span>
+            </p>
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path>
+              </svg>
+              <span>+92 300 1234567</span>
+            </p>
+          </address>
+
+          <div class="footer-socials" aria-label="Social Media Links">
+            <span class="footer-social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                ></path>
+              </svg>
+            </span>
+            <span class="footer-social-icon" aria-label="Twitter">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
+                ></path>
+              </svg>
+            </span>
+            <span class="footer-social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path
+                  d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                ></path>
+                <circle cx="17.5" cy="6.5" r="1" class="instagram-dot"></circle>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CityWide Lost &amp; Found. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/report-lost.js"></script>
+  </body>
+</html>

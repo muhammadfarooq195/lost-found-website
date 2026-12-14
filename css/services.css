@@ -1,0 +1,623 @@
+/* =========================================================
+   Page Container (Essential Alignment)
+   ========================================================= */
+
+.services-page {
+  padding-top: 0;
+  color: #0f172a;
+  background-color: var(--color-white, #ffffff);
+}
+
+.section-container {
+  width: min(calc(100% - 48px), 1160px);
+  margin: 0 auto;
+}
+
+/* =========================================================
+   1. Hero Banner Section (Matched with Original)
+   ========================================================= */
+
+.services-hero {
+  position: relative;
+  width: 100%;
+  background-color: #0f1b3c;
+}
+
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 80px);
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 42px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle at center,
+      rgba(15, 32, 78, 0.72) 0%,
+      rgba(9, 20, 48, 0.88) 80%
+    );
+  z-index: 1;
+}
+
+
+.services-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  width: 92%;
+  max-width: 1260px; /* Poora text block left se right tak widen karne ke liye */
+  margin: 0 auto;
+  padding: 0 20px;
+  color: var(--color-white, #ffffff);
+}
+
+.services-hero .hero-content h1 {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 20px;
+  color: var(--color-white, #ffffff);
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.services-hero .hero-content p {
+  width: 100%;
+  max-width: 820px; /* Paragraph bhi heading ke saath widen ho kar 2 lines mein aayega */
+  margin: 0 auto 32px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn-hero-primary,
+.btn-hero-secondary {
+  display: inline-flex;
+  min-width: 162px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 28px;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.btn-hero-primary {
+  background-color: var(--color-white, #ffffff);
+  border-color: var(--color-white, #ffffff);
+  color: #0f172a;
+}
+
+.btn-hero-primary:hover {
+  background-color: #e2e8f0;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.btn-hero-secondary {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.8);
+  color: var(--color-white, #ffffff);
+}
+
+.btn-hero-secondary:hover {
+  background-color: var(--color-white, #ffffff);
+  border-color: var(--color-white, #ffffff);
+  color: #0f172a;
+}
+
+/* =========================================================
+   Flickity Overrides for Hero Carousel (Original Match)
+   ========================================================= */
+
+.hero-carousel .flickity-viewport {
+  height: 100% !important;
+}
+
+.hero-carousel .flickity-slider {
+  height: 100%;
+}
+
+/* Left & Right Arrows + Hover Vertical Light Strip */
+.hero-carousel .flickity-button {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 56px;
+  height: 100%;
+  background: transparent;
+  color: #ffffff;
+  border-radius: 0;
+  transform: none;
+  transition: background-color 0.25s ease;
+  z-index: 5;
+}
+
+.hero-carousel .flickity-prev-next-button.previous {
+  left: 0;
+}
+
+.hero-carousel .flickity-prev-next-button.next {
+  right: 0;
+}
+
+.hero-carousel .flickity-button:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.hero-carousel .flickity-button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.hero-carousel .flickity-button .flickity-button-icon {
+  width: 16px;
+  height: 16px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  fill: #ffffff;
+}
+
+/* Bottom 3 Dots (Exact Gap & Active Size/Color) */
+.hero-carousel .flickity-page-dots {
+  bottom: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  z-index: 5;
+}
+
+.hero-carousel .flickity-page-dots .dot {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  background-color: rgba(255, 255, 255, 0.45);
+  opacity: 1;
+  border-radius: 50%;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.hero-carousel .flickity-page-dots .dot.is-selected {
+  background-color: #ffffff;
+  transform: scale(1.3);
+}
+
+/* =========================================================
+   2. Professional Services Section (Header & Timeline)
+   ========================================================= */
+
+.professional-services {
+  padding: 54px 0 96px;
+  background-color: var(--color-white, #ffffff);
+}
+
+.professional-services .section-header {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto 110px;
+  text-align: center;
+}
+
+.professional-services .section-header h2 {
+  margin: 0 0 14px;
+  color: #0f172a;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.professional-services .section-header p {
+  max-width: 810px;
+  margin: 0 auto;
+  color: var(--color-muted-text, #64748b);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+/* Timeline Wrapper (Isi se center line apni jagah rehti hai) */
+.services-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 110px;
+}
+
+/* Center Vertical Line */
+.services-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -55px;
+  left: 50%;
+  width: 3px;
+  background-color: var(--color-border-light);
+  transform: translateX(-50%);
+}
+
+.timeline-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 72px 1fr;
+  align-items: center;
+  gap: 0px;
+}
+
+.timeline-media {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #0f172a;
+  box-shadow:
+    0 12px 24px -6px rgb(15 23 42 / 14%),
+    0 4px 10px -4px rgb(15 23 42 / 8%);
+}
+
+.timeline-media video,
+.timeline-media img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Sirf Image wale poore box par hover transition (Video par nahi) */
+.timeline-media:has(img) {
+  transition: transform 350ms ease;
+}
+
+.timeline-media:has(img):hover {
+  transform: scale(1.05);
+}
+
+.timeline-marker {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #0f172a;
+  box-shadow: 0 0 0 5px var(--color-white);
+}
+
+.timeline-text {
+  padding: 0;
+  text-align: left;
+}
+
+.timeline-text h3 {
+  margin: 0 0 16px;
+  color: #0b1b3d;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.timeline-text p {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.68;
+}
+
+/* =========================================================
+   3. Lost & Found Services
+   ========================================================= */
+
+.lf-showcase {
+  padding: 80px 24px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #ffffff, #f4f7fc);
+}
+
+.lf-header {
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.lf-header h2 {
+  margin: 0 0 16px;
+  color: #0b1c3d;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.lf-header p {
+  max-width: 672px;
+  margin: 0 auto;
+  color: #4b5563;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.lf-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.lf-side {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  justify-content: center;
+  min-width: 0;
+}
+
+.lf-side img {
+  display: block;
+  width: 340px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 10%),
+    0 8px 10px -6px rgb(0 0 0 / 10%);
+}
+
+.lf-card {
+  position: absolute;
+  z-index: 2;
+  width: 240px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%);
+  animation: floatingCard 2.5s infinite alternate ease-in-out;
+}
+
+.lf-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.lf-card p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+}
+
+.lf-card-left {
+  right: -48px;
+  bottom: 48px;
+  border-top: 4px solid #0b1c3d;
+}
+
+.lf-card-left h3 {
+  color: #0b1c3d;
+}
+
+.lf-card-right {
+  top: 64px;
+  left: -48px;
+  border-top: 4px solid #132a5c;
+}
+
+.lf-card-right h3 {
+  color: #132a5c;
+}
+
+.lf-ring {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #0b1c3d;
+  border-radius: 50%;
+  opacity: 0.7;
+  pointer-events: none;
+  animation: ringUp 1.8s infinite alternate ease-in-out;
+}
+
+.lf-card-left .lf-ring {
+  top: -12px;
+  left: -12px;
+}
+
+.lf-card-right .lf-ring {
+  right: -12px;
+  bottom: -12px;
+  border-color: #132a5c;
+}
+
+@keyframes floatingCard {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes ringUp {
+  from {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(-10px);
+    opacity: 0.3;
+  }
+}
+
+.lf-center {
+  flex: 0 1 576px;
+  max-width: 576px;
+  text-align: left;
+}
+
+.lf-center h3 {
+  margin: 0 0 20px;
+  color: #0b1c3d;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.lf-center p {
+  margin: 0 0 24px;
+  color: #374151;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.625;
+}
+
+.lf-btn {
+  display: inline-block;
+  padding: 12px 40px;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #0b1c3d;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 10%),
+    0 4px 6px -4px rgb(0 0 0 / 10%);
+  transition: background-color 300ms ease;
+}
+
+.lf-btn:hover {
+  background: #132a5c;
+}
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .lf-row {
+    flex-direction: column;
+    gap: 72px;
+    max-width: 640px;
+  }
+
+  .lf-side {
+    flex: none;
+    width: min(340px, 100%);
+  }
+
+  .lf-center {
+    flex: none;
+    max-width: 576px;
+    text-align: center;
+  }
+
+  .lf-card-left {
+    right: -16px;
+    bottom: 28px;
+  }
+
+  .lf-card-right {
+    top: 48px;
+    left: -16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-carousel {
+    height: 460px;
+    min-height: 460px;
+  }
+
+  .professional-services {
+    padding: 56px 0 68px;
+  }
+
+  .lf-header {
+    margin-bottom: 48px;
+  }
+
+  .lf-header h2 {
+    font-size: 36px;
+  }
+
+  .lf-card {
+    width: 210px;
+    padding: 18px;
+  }
+
+  .services-timeline {
+    gap: 48px;
+  }
+
+  .services-timeline::before,
+  .timeline-marker {
+    display: none;
+  }
+
+  .timeline-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .timeline-row-reverse .timeline-media {
+    order: -1;
+  }
+
+  .timeline-media video,
+  .timeline-media img {
+    height: 220px;
+  }
+
+  .timeline-text {
+    padding: 0;
+  }
+}

@@ -1,77 +1,68 @@
-# 🔍 CityWide Lost & Found
+# 🔍 CityWide Lost & Found — Community Recovery Platform
 
-**A Smart City-Wide Lost & Found System — Connecting Communities Through Technology.**
-
-A modern, responsive web landing page designed to bridge the gap between item owners and verified finders. Built for smart cities, institutions, and local communities, the platform emphasizes speed, trust, geolocation reporting, and social responsibility. *(Currently in the frontend landing page phase, with full backend functionality planned for future updates.)*
-
----
-
-## ✨ Key Features & Sections
-
-* **Interactive Hero Carousel:** Multi-slide full-viewport hero section powered by **Flickity**, featuring custom zoom animations and dynamic pagination indicators.
-* **Responsive Navigation Header:** Fixed navigation bar with smooth mobile menu toggling, keyboard `Escape` key support, and outside-click dismissal.
-* **About System Showcase:** Split-column overview paired with an interactive **Flickity** image gallery.
-* **Animated Progress Counters:** Scroll-triggered statistics (**Total Cases**, **Covered Cases**, **Pending Cases**) driven by the **IntersectionObserver API**.
-* **City-Wide System Services:** Radial two-column feature layout highlighting *Lost Item Reporting*, *Found Item Submission*, *Location Tracking*, *Real-Time Notifications*, *Secure & Verified Reports*, *Cloud Storage*, *Mobile-Friendly Access*, and *Community Support*.
-* **Testimonials Autoplay Slider:** **Flickity**-powered testimonial carousel with custom navigation arrows, pagination dots, and automatic 5-second slide rotation.
-* **Mobile App Preview & Community Reviews:** Dedicated showcase for the upcoming mobile application alongside an interactive community feedback form.
-* **Smooth Accordion FAQ:** Native HTML `<details>`/`<summary>` FAQ section enhanced with smooth CSS grid-row transitions.
-
----
-
-## 🛠️ Tech Stack
-
-* **HTML5:** Semantic structure and accessible ARIA attributes.
-* **CSS3:** Custom properties (CSS variables), Flexbox, CSS Grid, and responsive media queries (`600px`, `768px`, `1024px`).
-* **Vanilla JavaScript (ES6+):** DOM manipulation, `IntersectionObserver` counters, and responsive navigation logic.
-* **Flickity:** Touch-enabled responsive carousels for Hero, About, and Testimonials sections.
-* **AOS (Animate On Scroll):** Scroll-triggered entrance animations with custom desktop positioning logic.
-
----
-
-## 📂 Project Structure
-
-```text
-lost-found-website/
-├── images/
-│   ├── about/            # System preview gallery images
-│   ├── faq/              # FAQ section illustration
-│   ├── features/         # Center radial feature graphic
-│   ├── hero/             # Hero carousel background slides
-│   ├── logo/             # Website brand logo
-│   ├── mobile-app/       # Mobile application preview mockup
-│   ├── reviews/          # Community review section image
-│   └── testimonials/     # Client avatar images
-├── index.html            # Main landing page markup
-├── style.css             # Custom stylesheet and responsive rules
-├── script.js             # Animations, sliders, counters, and menu logic
-└── README.md             # Project documentation
-```
-
----
-
-## 🚀 Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Open the project:**
-   Navigate into the project folder and open `index.html` in any modern web browser (or run via VS Code **Live Server**).
+A modern, responsive, multi-page web platform built to help communities report, track, and reconnect with their lost and found belongings through structured workflows, real-time filtering, and interactive UI components.
 
 ---
 
 ## 🌐 Live Demo
-
-👉 **[CityWide Lost & Found Live](https://muhammadfarooq195.github.io/lost-found-website/)
+🔗 **[View Live Website on GitHub Pages](https://github.io)** *(replace with your exact GitHub Pages URL if different)*
 
 ---
 
-## 🚧 Roadmap
+## 📄 Pages Included (8 Complete Pages)
+1. **Home (`index.html`)** — Hero overview, key recovery features, community highlights, and call-to-action sections.
+2. **About (`about.html`)** — Platform mission, vision, core values, and community impact workflow.
+3. **Services (`services.html`)** — Interactive Flickity hero carousel, step-by-step service timeline with video/image previews, and recovery process showcase.
+4. **Report Lost (`report-lost.html`)** — Community lost item listings, live search/filter bar, and interactive modal form to submit new lost item reports.
+5. **Report Found (`report-found.html`)** — Community found item listings, category filtering, and interactive modal form to register discovered belongings.
+6. **Contact (`contact.html`)** — Direct support inquiry form, contact information cards, and location details.
+7. **Login (`login.html`)** — Clean split-screen authentication interface for returning users.
+8. **Sign Up (`signup.html`)** — Modern split-screen account registration interface for new community members.
 
-- [x] Responsive landing page UI & layout
-- [x] Flickity sliders & AOS scroll animations
-- [x] Animated progress counters & accessible mobile menu
-- [ ] User authentication (Login / Sign Up modals & backend)
-- [ ] Functional Report Lost & Submit Found item forms
-- [ ] Dynamic database integration for live case counters and community reviews
+---
+
+## ✨ Key Features
+- **Responsive Multi-Page Architecture:** Seamless navigation across desktop, tablet, and mobile devices with an interactive hamburger menu.
+- **Interactive Reporting Modals:** Accessible `<dialog>` modal forms on both *Report Lost* and *Report Found* pages for quick item submission.
+- **Carousels & Scroll Animations:** Powered by **Flickity** for touch-friendly hero sliders and **AOS (Animate On Scroll)** for smooth reveal transitions.
+- **Modular Codebase:** Clean separation of semantic HTML5, page-specific CSS3 stylesheets, and vanilla ES6+ JavaScript modules.
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** HTML5, CSS3 (Custom Properties, Flexbox, CSS Grid), Vanilla JavaScript (ES6+)
+- **Libraries & Plugins:** [Flickity v2.3.0](https://metafizzy.co) & [AOS v2.3.1](https://github.io)
+- **Version Control & Hosting:** Git, GitHub, GitHub Pages
+
+---
+
+## 📂 Project Structure
+```text
+lost-found-website/
+├── index.html
+├── about.html
+├── services.html
+├── contact.html
+├── report-lost.html
+├── report-found.html
+├── login.html
+├── signup.html
+├── css/
+│   ├── style.css
+│   ├── home.css
+│   ├── about.css
+│   ├── services.css
+│   ├── contact.css
+│   ├── report-lost.css
+│   ├── report-found.css
+│   ├── login.css
+│   └── signup.css
+├── js/
+│   ├── home.js
+│   ├── about.js
+│   ├── service.js
+│   ├── contact.js
+│   ├── report-lost.js
+│   └── report-found.js
+├── images/
+└── README.md

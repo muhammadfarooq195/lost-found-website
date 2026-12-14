@@ -1,0 +1,666 @@
+.lost-hero {
+  position: relative;
+  padding: 80px 24px;
+  overflow: hidden;
+  color: var(--color-white);
+  background: linear-gradient(to bottom, #1e3a8a, #3b82f6);
+}
+
+.lost-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.lost-hero h1 {
+  margin: 0 0 24px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.lost-hero-content > p {
+  max-width: 768px;
+  margin: 0 auto 48px;
+  color: #e5e7eb;
+  font-size: 18px;
+  line-height: 1.625;
+  animation: lost-fade-in-up 700ms 120ms both;
+}
+
+.lost-hero h1,
+.lost-guidance-card {
+  animation: lost-fade-in-up 700ms both;
+}
+
+.lost-guidance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.lost-guidance-card {
+  scale: 1;
+  padding: 32px;
+  border-radius: 16px;
+  color: #0b1c3d;
+  background: var(--color-white);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%);
+  animation: lost-fade-in-up 800ms ease-out 400ms forwards;
+  text-align: left;
+  transition: all 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lost-guidance-card:hover {
+  scale: 1.05;
+}
+
+.lost-guidance-card h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.lost-guidance-card ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+  font-size: 14px;
+  line-height: 22.75px;
+  list-style: none;
+}
+
+.lost-guidance-card li::before {
+  content: "• ";
+}
+
+.start-posting-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 40px;
+  border-radius: 8px;
+  color: #0b1c3d;
+  background: var(--color-white);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-decoration: none;
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 10%),
+    0 4px 6px -4px rgb(0 0 0 / 10%);
+  transition:
+    transform 300ms ease,
+    background-color 300ms ease;
+}
+
+.start-posting-button:hover,
+.start-posting-button:focus-visible {
+  transform: scale(1.05);
+  background: #e5e7eb;
+}
+
+.lost-reports-section {
+  min-height: 100vh;
+  padding: 56px 16px;
+  overflow: hidden;
+  background: linear-gradient(to bottom right, #f8faff, #fff 50%, #eef3ff);
+}
+
+.lost-reports-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.lost-reports-header {
+  display: flex;
+  min-height: 259px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.lost-reports-intro {
+  width: 100%;
+  max-width: 672px;
+}
+
+.community-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  border: 1px solid rgb(11 28 61 / 10%);
+  border-radius: 999px;
+  color: #0b1c3d;
+  background: rgb(11 28 61 / 5%);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.community-label svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.lost-reports-intro h2 {
+  margin: 0;
+  color: #0b1c3d;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.lost-reports-intro > p {
+  max-width: 672px;
+  margin: 16px 0 0;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.625;
+}
+
+.lost-search {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 448px;
+  margin-top: 24px;
+}
+
+.lost-search svg {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  fill: none;
+  stroke: #6b7280;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  pointer-events: none;
+}
+
+.lost-search input {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px 12px 48px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  color: #111827;
+  background: #f9fafb;
+  font: inherit;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.lost-search input:focus {
+  outline: none;
+  border-color: #0b1c3d;
+  box-shadow: 0 0 0 2px rgb(11 28 61 / 15%);
+}
+
+.lost-report-count-card {
+  position: relative;
+  width: 290px;
+  min-width: 290px;
+  overflow: hidden;
+  padding: 24px;
+  border-radius: 30px;
+  color: var(--color-white);
+  background: #0b1c3d;
+  box-shadow: 0 20px 60px rgb(11 28 61 / 25%);
+}
+
+.lost-report-count-card::before {
+  position: absolute;
+  top: -38px;
+  right: -32px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 5%);
+  content: "";
+}
+
+.lost-report-count-content {
+  position: relative;
+  z-index: 1;
+}
+
+.lost-report-count-content > p {
+  margin: 0 0 8px;
+  color: rgb(255 255 255 / 70%);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.lost-report-count-content h3 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 48px;
+}
+
+.open-report-modal {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 12px 8px;
+  border: 0;
+  border-radius: 16px;
+  color: #0b1c3d;
+  background: var(--color-white);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 10%);
+  transition:
+    background-color 300ms ease,
+    transform 300ms ease;
+}
+
+.open-report-modal:hover,
+.open-report-modal:focus-visible {
+  transform: translateY(-1px);
+  background: #f3f4f6;
+}
+
+.open-report-modal svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.lost-empty-state {
+  min-height: 396px;
+  margin-top: 275px;
+  padding: 96px 0;
+  text-align: center;
+}
+
+.lost-empty-icon {
+  display: grid;
+  width: 112px;
+  height: 112px;
+  place-items: center;
+  margin: 0 auto 24px;
+  border: 0;
+  border-radius: 50%;
+  color: #0b1c3d;
+  background: rgb(11 28 61 / 5%);
+}
+
+.lost-empty-icon svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.lost-empty-state h3 {
+  margin: 0 0 12px;
+  color: #0b1c3d;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.lost-empty-state p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.lost-report-dialog {
+  width: min(512px, calc(100vw - 32px));
+  max-width: 512px;
+  max-height: 90vh;
+  margin: auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 32px;
+  color: #111827;
+  background: transparent;
+}
+
+.lost-report-dialog::backdrop {
+  background: rgb(0 0 0 / 50%);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.lost-report-modal {
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 32px;
+  background: var(--color-white);
+  box-shadow: 0 20px 80px rgb(0 0 0 / 25%);
+}
+
+.close-report-modal {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  color: #9ca3af;
+  background: transparent;
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.close-report-modal:hover,
+.close-report-modal:focus-visible {
+  color: #374151;
+}
+
+.close-report-modal svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.lost-modal-heading {
+  margin: 0 0 28px;
+  padding-right: 28px;
+}
+
+.lost-modal-heading h2 {
+  margin: 0;
+  color: #0b1c3d;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.lost-modal-heading p {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.lost-report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lost-form-group > label,
+.lost-upload-label {
+  display: block;
+  margin: 0 0 8px;
+  color: #0b1c3d;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.lost-form-group input:not([type="file"]),
+.lost-form-group textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  color: #111827;
+  background: #f9fafb;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 24px;
+  transition: box-shadow 200ms ease;
+}
+
+.lost-form-group input:not([type="file"]) {
+  min-height: 50px;
+}
+
+.lost-form-group textarea {
+  min-height: 122px;
+  resize: none;
+}
+
+.lost-form-group input:not([type="file"]):focus,
+.lost-form-group textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #0b1c3d;
+}
+
+.lost-upload-group .lost-upload-label {
+  margin-bottom: 12px;
+}
+
+.lost-upload-area {
+  display: flex;
+  min-height: 192px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  border: 2px dashed #d1d5db;
+  border-radius: 24px;
+  cursor: pointer;
+  transition:
+    border-color 300ms ease,
+    background-color 300ms ease;
+}
+
+.lost-upload-area:hover,
+.lost-upload-area:focus-within {
+  border-color: #0b1c3d;
+  background: rgb(239 246 255 / 40%);
+}
+
+.lost-upload-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  color: #0b1c3d;
+  background: rgb(11 28 61 / 10%);
+}
+
+.lost-upload-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.lost-upload-title {
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.lost-upload-types {
+  margin-top: 4px;
+  color: #9ca3af;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.lost-upload-area input[type="file"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.submit-lost-report {
+  width: 100%;
+  min-height: 52px;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 16px;
+  color: var(--color-white);
+  background: #0b1c3d;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 10%);
+  transition:
+    background-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.submit-lost-report:hover,
+.submit-lost-report:focus-visible {
+  background: #132a5c;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 10%);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@keyframes lost-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 640px) {
+  .lost-reports-section {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .lost-reports-intro > p {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .lost-hero h1 {
+    font-size: 48px;
+    line-height: 60px;
+  }
+
+  .lost-hero-content > p {
+    font-size: 20px;
+  }
+
+  .lost-reports-intro h2 {
+    font-size: 48px;
+    line-height: 60px;
+  }
+}
+
+@media (max-width: 767px) {
+  .lost-guidance-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .lost-guidance-card {
+    padding: 28px 24px;
+  }
+
+  .lost-reports-header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .lost-report-count-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .lost-empty-state {
+    margin-top: 140px;
+  }
+
+  .lost-report-dialog {
+    width: calc(100vw - 32px);
+  }
+
+  .lost-report-modal {
+    padding: 24px 20px;
+  }
+
+  .lost-modal-heading h2 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lost-hero h1,
+  .lost-hero-content > p,
+  .lost-guidance-card {
+    animation: none;
+  }
+
+  .lost-guidance-card,
+  .start-posting-button,
+  .open-report-modal,
+  .lost-upload-area,
+  .submit-lost-report {
+    transition: none;
+  }
+}
