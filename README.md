@@ -5,7 +5,7 @@ A modern, responsive, multi-page web platform built to help communities report, 
 ---
 
 ## 🌐 Live Demo
-🔗 **[View Live Website on GitHub Pages](https://github.io)** *(replace with your exact GitHub Pages URL if different)*
+🔗 **[View Live Website on GitHub Pages](https://muhammadfarooq195.github.io/lost-found-website/)
 
 ---
 
